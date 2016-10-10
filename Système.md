@@ -14,7 +14,11 @@ en place avec un Linux, la plus connue est Boot2docker.
 
 Création des DockerFiles : 
 > Les Dockerfile, document de 'chef d'orcherstre' permet à 2 utilisateurs avec des OS 
-diférents de monter une image similaire. 
+diférents de monter une image similaire.
+
+Notre projet : 
+> Dans notre projet nous allons nous servir de Docker pour lancer plusieurs machines sur un seul ordinateur.
+Et lancer des scriptes qui permettrons de surcharger les machines. Ensuite un autre groupe s'occupera de la visualisation de la charge.
 
  Code pour voir ton image :
 
