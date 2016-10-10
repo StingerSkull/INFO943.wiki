@@ -1,14 +1,18 @@
 Docker : (lien source "https://www.wanadev.fr/23-tuto-docker-comprendre-docker-partie1/") 
-> Docker permet de créer des environnements (appelées conainers) de manière à isoler des
+>Docker permet de créer des environnements (appelées conainers) de manière à isoler des
 applications. Docker n'est pas considéré comme une VM malgré que en terme d'utilisation, il 
 peut être apparenté à une VM. Il permet de lancer un environnement, et isoler les composants 
-de ce container avec les composants de mon hôte. Il est bien plus perfomant que les VMs.
+de ce container avec les composants de mon hôte. Mais il est bien plus perfomant que les VMs.
+Car dans une machine virtuelle, tu alloues physiquement de la RAM et du stockage alors que 
+avec Docker, tout est partagé avec le Linux Hote qui utilise Docker.
+> Docker fonctionne uniquement en présence du Kernel Linux, cependant des VMs ont été mise 
+en place avec un Linux, la plus connue est Boot2docker. 
       
 
 Création des DockerFiles : 
 
-      Les Dockerfiles sont des ficher qui permettent de construir une image Docker adaptée à
- nos besoin, étape par étape.
+      Les Dockerfile, document de 'chef d'orcherstre' permet à 2 utilisateurs avec des OS 
+diférents de monter une image similaire. 
 
  Code pour voir ton image :
 
