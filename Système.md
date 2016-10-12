@@ -22,7 +22,7 @@ Et lancer des scriptes qui permettrons de surcharger les machines. Ensuite un au
 
 Création de charge sur un site grâce a TSUNG [(lien source)](http://www.blog.florian-bogey.fr/tutoriel-tests-montee-charge-tsung-partie-2.html)
 
-TSUNG est un outil qui permet de faire des test de montée en charge sur une architecture, il peut géré touts type de protocoles tel que HTTP, WebDAV, SOAP, PostgreSQL, MYSQL et le LDAP.
+> TSUNG est un outil qui permet de faire des test de montée en charge sur une architecture, il peut géré touts type de protocoles tel que HTTP, WebDAV, SOAP, PostgreSQL, MYSQL et le LDAP.
 Il permet de simuler la monter en charge automatique ou par des scénarios que nous pouvons définir manuellement ou en enregistrant une activité qui pourra être ensuite reproduite.
 
  Code pour voir ton image :
