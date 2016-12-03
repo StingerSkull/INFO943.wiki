@@ -1,0 +1,18 @@
+# Cahier des charges 
+
+      Nous avons réaliser un projet dans le cadre de notre cours INFO943 "Supervision". Ce projet consiste à réaliser la supervision de plusieurs machines répartie dans le monde. Ce projet a été réalisé par le groupe FI5 IAI de la promo 2016/2017. 
+
+     Pour réaliser ce projets, il faut tout d'abord simuler des machines virtuels et ajouter des charges pour chacune d'elles. Ensuite ils faut récupérer ces informations et les stocker dans une base de données. Finalement il faut afficher les résultats sous forme de courbe ou de tableau pour être facilement compréhensible.
+
+    Nous avons répartie ces taches en trois groupe de travaille.
+         Groupe 1 : Simulation des machines et création de scriptes de surcharge machines.
+         Groupe 2 : Exportation des données machines et stockage dans une base de données.
+         Groupe 3 : Affichage sur un moniteur les courbes et les tableaux des charges machines.
+
+
+ 
+ 
+
+ 
+   
+
