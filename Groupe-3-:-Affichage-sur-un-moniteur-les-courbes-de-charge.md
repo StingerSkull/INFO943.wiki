@@ -17,17 +17,17 @@ Nous allons réaliser une interface similaire à celle de DataDOG :
 <p align="center">
 ![](https://cloud.githubusercontent.com/assets/16222573/21144752/18dec1b0-c14c-11e6-99b6-7be70e9747f7.png)
 
-<br><br>
+<br>
 
 ## Combien de pages ? 
 Dans un premier temps nous allons créer une page principale présentant les différents services d’échanges. Puis chaque service aura une page associée.
 
-<br><br>
+<br>
 
 ## Que représentes sur celles-ci ?
 On récupère des informations qui sont propres à la carte Raspberry PI telles que la charge, la mémoire, le delay, le temps de traitement d'une information. Par exemple, la charge à la granularité de la minute de l'heure et/ou d'une ou de plusieurs machine virtuelle. Il serait éventuellement possible de faire des statistiques dessus.
 
-<br><br>
+<br>
 
 ## Quel type de commmunication ?
 * Graphique
@@ -36,12 +36,12 @@ On récupère des informations qui sont propres à la carte Raspberry PI telles 
 * Camembert
 * Cadran à aiguille
 
-<br><br>
+<br>
 
 ## Remarque
 C'est dans Taurus qu'on réalise les interfaces utilisateurs, puis dans Sardana qu'on utilise ces interfaces.
 
-<br><br>
+<br>
 
 ## Idées d'interfaces
 * Construire des tableaux de bord interactifs en temps réel :
@@ -89,7 +89,7 @@ Lorsqu’on envoie une url sur l’interface web créée, on récupère la répo
 
 Le système tango s’interface avec des drivers. On génère dans le driver lui-même la valeur de l’équipement.
 
-<br><br>
+<br>
 
 ## Comparatif DataDOG vs Sardana-Tango
 DataDog est un logiciel de supervision complet mais payant, il propose une vision des systèmes détaillé et une maintenance complète sans que nous ayons à intervenir.
@@ -114,7 +114,7 @@ Sur cette interface sont visible :
 
 Nous avons été orientés vers Sardana qui est un module Python permettant de créer des interfaces graphiques.
 
-<br><br>
+<br>
 
 ## Sardana-Tango
 Contrairement à DataDOG, Sardana est gratuit mais il faut le configurer par rapport à nos attentes. Sardana permet d'utiliser des interfaces créées sur Taurus donnant un rendu comme ci-dessous
