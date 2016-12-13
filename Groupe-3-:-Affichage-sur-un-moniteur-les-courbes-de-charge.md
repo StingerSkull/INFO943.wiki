@@ -34,27 +34,27 @@ C'est dans Taurus qu'on réalise les interfaces utilisateurs, puis dans Sardana 
 
 ## Idées d'interfaces
 * Construire des tableaux de bord interactifs en temps réel: 
-* * Voir des graphiques en temps réel
-* * Calcul des ratios, moyennes...
+Voir des graphiques en temps réel
+Calcul des ratios, moyennes...
 
 * Rechercher et corréler les métriques et les évènements:
-* * Voir qui a fait quoi, dans le contexte
-* * Mises à jour de configuration pertinentes ou des tâches planifiées
-* * Corréler et trouver la cause racine
+Voir qui a fait quoi, dans le contexte
+Mises à jour de configuration pertinentes ou des tâches planifiées
+Corréler et trouver la cause racine
 
 * Partager ce qui a été vu, écrire ce qui a été fait:
-* * Visibilité au sein des équipes
-* * Annoter les changements
-* * Voir qui a répondu à une alerte
+Visibilité au sein des équipes
+Annoter les changements
+Voir qui a répondu à une alerte
 
 * Etre alerté sur les questions critiques:
-* * Être averti des problèmes de performance
-* * Recevoir des alertes sur une métrique, pour un seul hôte ou un cluster entier
-* * Recevoir des alertes par e-mail
+Être averti des problèmes de performance
+Recevoir des alertes sur une métrique, pour un seul hôte ou un cluster entier
+Recevoir des alertes par e-mail
 
 * Écrire de nouvelles intégrations:
-* * Accès aux API
-* * Capturer les évènements et les paramètres des applications
+Accès aux API
+Capturer les évènements et les paramètres des applications
 
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
