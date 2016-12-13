@@ -53,6 +53,8 @@ Une fois notre container Ubuntu créé,  nous allons créer un fichier C permett
 
 Puis, nous allons créer un fichier C permettant de réaliser un algorithme de tri par propagation. Celui-ci consiste à comparer répétitivement les éléments consécutifs d'un tableau, et à les permuter lorsqu'ils sont mal triés. A la fin de l’algorithme, notre fonction nous retournera le tableau des valeurs classées dans l’ordre croissant.
 
+![](https://drive.google.com/open?id=0BzGNTdDMyXcqYVpjVS1GNUk4Szg)
+
 
  
 
