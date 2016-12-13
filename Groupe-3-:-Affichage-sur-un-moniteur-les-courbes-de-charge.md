@@ -37,22 +37,22 @@ C'est dans Taurus qu'on réalise les interfaces utilisateurs, puis dans Sardana 
  * Voir des graphiques en temps réel
  * Calcul des ratios, moyennes...
 
-*** Rechercher et corréler les métriques et les évènements:**
+* ** Rechercher et corréler les métriques et les évènements:**
  * Voir qui a fait quoi, dans le contexte
  * Mises à jour de configuration pertinentes ou des tâches planifiées
  * Corréler et trouver la cause racine
 
-*** Partager ce qui a été vu, écrire ce qui a été fait:**
+* ** Partager ce qui a été vu, écrire ce qui a été fait:**
  * Visibilité au sein des équipes
  * Annoter les changements
  * Voir qui a répondu à une alerte
 
-*** Etre alerté sur les questions critiques:
+* ** Etre alerté sur les questions critiques:**
  * Être averti des problèmes de performance
  * Recevoir des alertes sur une métrique, pour un seul hôte ou un cluster entier
  * Recevoir des alertes par e-mail
 
-*** Écrire de nouvelles intégrations:
+* ** Écrire de nouvelles intégrations:**
  * Accès aux API
  * Capturer les évènements et les paramètres des applications
 
