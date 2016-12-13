@@ -12,10 +12,9 @@ Nous voulons que notre interface graphique rassemble différents points essentie
 * En temps réel
 * Ergonomique
 
-Nous allons réaliser une interface similaire à celle de DataDOG
+Nous allons réaliser une interface similaire à celle de DataDOG :
 
 ![](https://cloud.githubusercontent.com/assets/16222573/21144752/18dec1b0-c14c-11e6-99b6-7be70e9747f7.png)
-Format: ![Alt Text](url)
 
 
 
