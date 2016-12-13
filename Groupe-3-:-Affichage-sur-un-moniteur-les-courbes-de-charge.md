@@ -79,6 +79,6 @@ Le système tango s’interface avec des drivers. On génère dans le driver lui
 ## Comparatif DataDOG vs Sardana-Tango
 DataDog est un logiciel de supervision complet mais payant, il propose une vision des systèmes détaillé et une maintenance complète sans que nous ayons à intervenir.
 Le plus gros inconvénient est le prix de ce service qui est extrêmement coûteux comme donnée ci-dessous 
-
+![](https://cloud.githubusercontent.com/assets/16222573/21145953/5e14fef8-c150-11e6-9483-2f77ee80e4bf.png)
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
