@@ -88,6 +88,30 @@ Le travail qui nous est demandé et de faire une interface graphique qui nous pe
 
 ![](https://cloud.githubusercontent.com/assets/16222573/21146035/a5f61932-c150-11e6-92b7-3789dd027f3d.png)
 
+Sur cette interface sont visible :
+	Une fenêtre d’alerte avec temps de supervision et notes
+	Une liste des applications supervisées
+	Un graphique représentant la latence
+	Un graphique représentant les données échangé
+	et bien plus encore…
+
+Nous avons été orientés vers Sardana qui est un module Python permettant de créer des interfaces graphiques.
+
+## Sardana-Tango
+Contrairement à DataDOG, Sardana est gratuit mais il faut le configurer par rapport à nos attentes. Sardana permet d'utiliser des interfaces créées sur Taurus donnant un rendu comme ci-dessous
+
+![](https://cloud.githubusercontent.com/assets/16222573/21146166/ff1dd446-c150-11e6-9cc9-6782f1e352f3.png)
+
+Pour cela nous devons jongler avec tous les logiciels dont Sardana dépend comme Python, Tango et Taurus.
+
+Nous installerons tout d’abord Tango pour faire fonctionner une machine linux contenant Taurus.
+Les interfaces de Taurus ainsi créées ressemblent à ceci
+
+![](https://cloud.githubusercontent.com/assets/16222573/21146196/1d282ed2-c151-11e6-980e-414c0f1dc989.png)
+
+
+
+
 
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
