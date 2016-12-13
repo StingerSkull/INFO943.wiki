@@ -33,10 +33,9 @@ On récupère des informations qui sont propres à la carte Raspberry PI telles 
 C'est dans Taurus qu'on réalise les interfaces utilisateurs, puis dans Sardana qu'on utilise ces interfaces.
 
 ## Idées d'interfaces
-* Construire des tableaux de bord interactifs en temps réel :
+* **Construire des tableaux de bord interactifs en temps réel :**
  * Voir des graphiques en temps réel
  * Calcul des ratios, moyennes...
-
 
 * Rechercher et corréler les métriques et les évènements:
  * Voir qui a fait quoi, dans le contexte
