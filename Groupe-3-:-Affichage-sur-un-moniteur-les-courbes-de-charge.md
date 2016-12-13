@@ -56,5 +56,26 @@ C'est dans Taurus qu'on réalise les interfaces utilisateurs, puis dans Sardana 
  * Accès aux API
  * Capturer les évènements et les paramètres des applications
 
+## Projet
+# Outils utilisés
+Dans un premier temps, nous avons procédé à l’installation des différents logiciels nécessaires pour la réalisation de notre partie. Nous avons eu besoin de Docker, Sardana et Tango.
+
+Le logiciel Sardana est basé sur une architecture client-serveur. C’est un outil qui permet de faire des interfaces utilisateurs pour TANGO (Programmation Python).
+
+Jive permet d'accéder à l'ensemble des machines connectées sur le réseau (non-utilisé dans un premier temps: simulation)
+
+Pogo permet de créer des machines Tango (réelles ou virtuelles):
+	Pour créer une machine virtuelle il faut spécifier un type de classe "Simulators" dans le champ "Class family".
+	Le bus utilisé est le bus "TCP/UDP".
+	Des commandes (mise en marche/arrêt/redémarrage/etc) de la machine et attributs (charge CPU, delay, etc) peuvent être implémentés.
+	Le fichier généré est un fichier python.
+
+En dehors de la simulation, il y a un driver qui permet d’accéder à la métrique (ou la commande).
+
+Lorsqu’on envoie une url sur l’interface web créée, on récupère la réponse que l’on veut. Le driver virtuel va générer une fonction qui va nous renvoyer une valeur (bout de code qui émule ce que l’on veut construire.
+
+Le système tango s’interface avec des drivers. On génère dans le driver lui-même la valeur de l’équipement.
+
+# Comparatif DataDOG vs Sardana-Tango
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
