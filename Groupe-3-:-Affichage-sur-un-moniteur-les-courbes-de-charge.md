@@ -14,7 +14,7 @@ Nous voulons que notre interface graphique rassemble différents points essentie
 
 Nous allons réaliser une interface similaire à celle de DataDOG
 
-![GitHub Logo](E:/INFO943 - Supervision/Figure_1.png)
+![GitHub Logo](/images/Figure_1.png)
 Format: ![Site web DataDog](url)
 
 
