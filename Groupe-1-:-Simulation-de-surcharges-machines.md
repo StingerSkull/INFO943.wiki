@@ -37,6 +37,11 @@ Après avoir chercher plusieurs solutions nous avons choisi de créer des surcha
 
 ###Scénario Python : 
 
+Dans le programme Python nous utilisons les multi-thread. Nous avons créé une fonction capable d’utiliser de manière aléatoire les CPU, pour cela, nous utilisons des tirages aléatoire et des temporisations.
+
+Dans un premier temps, nous faisons un premier tirage aléatoire d’une variable flottante que l’on met dans une variable. Ensuite, nous rentrons dans une boucle While qui a pour condition de sortie qu’un autre tirage aléatoire soit égale au premier. Quand cette condition est atteinte, un dernier tirage aléatoire est effectué afin de mettre en pause la fonction un certain temps puis celle-ci recommence.
+
+
  
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
