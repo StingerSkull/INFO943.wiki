@@ -1,7 +1,7 @@
 # Introduction
 
 Nous allons concevoir un environnement graphique et procéder à la définition d'alertes. Pour cela, nous allons dans un premier temps faire un driver virtuel, qui va permettre de construire un ensemble aléatoire de valeurs pour simuler une vraie machine.
-
+<br>
 
 # Cahier des charges
 ## Contraintes
