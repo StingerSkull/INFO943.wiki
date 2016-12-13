@@ -1,3 +1,5 @@
+![](http://www.altiore-technologie.fr/wp-content/uploads/2016/03/supervision-infogerance-altiore-technologie-1.png)
+
 # Cahier des charges
    Nous avons réalisé un projet dans le cadre de notre cours INFO943 "Supervision".
 Ce projet consiste à réaliser la supervision de plusieurs machines répartient dans le monde. 
