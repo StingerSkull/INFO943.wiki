@@ -14,7 +14,7 @@ Nous voulons que notre interface graphique rassemble différents points essentie
 
 Nous allons réaliser une interface similaire à celle de DataDOG :
 
-.right[![Centered image](https://cloud.githubusercontent.com/assets/16222573/21144752/18dec1b0-c14c-11e6-99b6-7be70e9747f7.png)]
+.center[![Centered image](https://cloud.githubusercontent.com/assets/16222573/21144752/18dec1b0-c14c-11e6-99b6-7be70e9747f7.png)]
 
 ## Combien de pages ? 
 Dans un premier temps nous allons créer une page principale présentant les différents services d’échanges. Puis chaque service aura une page associée.
