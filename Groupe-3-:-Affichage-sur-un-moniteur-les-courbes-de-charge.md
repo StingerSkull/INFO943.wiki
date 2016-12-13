@@ -66,10 +66,10 @@ Le logiciel Sardana est basé sur une architecture client-serveur. C’est un ou
 Jive permet d'accéder à l'ensemble des machines connectées sur le réseau (non-utilisé dans un premier temps: simulation)
 
 Pogo permet de créer des machines Tango (réelles ou virtuelles):
-	Pour créer une machine virtuelle il faut spécifier un type de classe "Simulators" dans le champ "Class family".
-	Le bus utilisé est le bus "TCP/UDP".
-	Des commandes (mise en marche/arrêt/redémarrage/etc) de la machine et attributs (charge CPU, delay, etc) peuvent être implémentés.
-	Le fichier généré est un fichier python.
+* Pour créer une machine virtuelle il faut spécifier un type de classe "Simulators" dans le champ "Class family".
+* Le bus utilisé est le bus "TCP/UDP".
+* Des commandes (mise en marche/arrêt/redémarrage/etc) de la machine et attributs (charge CPU, delay, etc) peuvent être implémentés.
+* Le fichier généré est un fichier python.
 
 En dehors de la simulation, il y a un driver qui permet d’accéder à la métrique (ou la commande).
 
