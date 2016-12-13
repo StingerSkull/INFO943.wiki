@@ -15,7 +15,7 @@ Nous voulons que notre interface graphique rassemble différents points essentie
 Nous allons réaliser une interface similaire à celle de DataDOG :
 
 <p align="center">
-<![](https://cloud.githubusercontent.com/assets/16222573/21144752/18dec1b0-c14c-11e6-99b6-7be70e9747f7.png)>
+![](https://cloud.githubusercontent.com/assets/16222573/21144752/18dec1b0-c14c-11e6-99b6-7be70e9747f7.png)
 
 ## Combien de pages ? 
 Dans un premier temps nous allons créer une page principale présentant les différents services d’échanges. Puis chaque service aura une page associée.
@@ -81,12 +81,14 @@ Le système tango s’interface avec des drivers. On génère dans le driver lui
 DataDog est un logiciel de supervision complet mais payant, il propose une vision des systèmes détaillé et une maintenance complète sans que nous ayons à intervenir.
 Le plus gros inconvénient est le prix de ce service qui est extrêmement coûteux comme donnée ci-dessous 
 
+<p align="center">
 ![](https://cloud.githubusercontent.com/assets/16222573/21145953/5e14fef8-c150-11e6-9483-2f77ee80e4bf.png)
 
 Le service coûte 15€/mois/machine, alors que ces fonctionnalités sont faisables par d’autre moyens.
 
 Le travail qui nous est demandé et de faire une interface graphique qui nous permet de visualiser et contrôler des systèmes à distance comme le ferait DataDOG en s’appuyant sur leur interface : 
 
+<p align="center">
 ![](https://cloud.githubusercontent.com/assets/16222573/21146035/a5f61932-c150-11e6-92b7-3789dd027f3d.png)
 
 Sur cette interface sont visible :
@@ -101,6 +103,7 @@ Nous avons été orientés vers Sardana qui est un module Python permettant de c
 ## Sardana-Tango
 Contrairement à DataDOG, Sardana est gratuit mais il faut le configurer par rapport à nos attentes. Sardana permet d'utiliser des interfaces créées sur Taurus donnant un rendu comme ci-dessous
 
+<p align="center">
 ![](https://cloud.githubusercontent.com/assets/16222573/21146166/ff1dd446-c150-11e6-9cc9-6782f1e352f3.png)
 
 Pour cela nous devons jongler avec tous les logiciels dont Sardana dépend comme Python, Tango et Taurus.
@@ -108,6 +111,7 @@ Pour cela nous devons jongler avec tous les logiciels dont Sardana dépend comme
 Nous installerons tout d’abord Tango pour faire fonctionner une machine linux contenant Taurus.
 Les interfaces de Taurus ainsi créées ressemblent à ceci
 
+<p align="center">
 ![](https://cloud.githubusercontent.com/assets/16222573/21146196/1d282ed2-c151-11e6-980e-414c0f1dc989.png)
 
 
