@@ -11,7 +11,8 @@ dans une base de données. Finalement il faut afficher les résultats sous forme
 de tableau pour être facilement compréhensible.
 
    Nous avons répartie ces taches en trois groupes de travaille : 
-* Groupe 1 : [Création de machines virtuel avec de la surcharge](https://github.com/RSPierreLB/INFO943/wiki/Groupe-1-:-Simulation-de-surcharges-machines) Auteurs : CHRISTIAN Kiban, DEFOUR Michaël, ELAOUAM Najwa, GARNACHO Jordi, GUERIN Alec
+* Groupe 1 : [Création de machines virtuel avec de la surcharge](https://github.com/RSPierreLB/INFO943/wiki/Groupe-1-:-Simulation-de-surcharges-machines)
+ Auteurs : CHRISTIAN Kiban, DEFOUR Michaël, ELAOUAM Najwa, GARNACHO Jordi, GUERIN Alec
 * Groupe 2 : [Exportation des données machines et stockage dans une base de données.](https://github.com/RSPierreLB/INFO943/wiki/Groupe-2-:-Exportation-des-donn%C3%A9es-machines)
 * Groupe 3 : [Affichage sur un moniteur les courbes et les tableaux des charges machines](https://github.com/RSPierreLB/INFO943/wiki/Groupe-3-:-Affichage-sur-un-moniteur-les-courbes-de-charge)
 
