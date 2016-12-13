@@ -12,7 +12,7 @@ Nous voulons que notre interface graphique rassemble différents points essentie
 * En temps réel
 * Ergonomique
 
-Nous allons réaliser une interface similaire à celle de DataDOG :
+Nous allons réaliser une interface similaire à celle de DataDOG comme ci-dessous:
 
 <p align="center">
 ![](https://cloud.githubusercontent.com/assets/16222573/21144752/18dec1b0-c14c-11e6-99b6-7be70e9747f7.png)
@@ -24,7 +24,7 @@ Dans un premier temps nous allons créer une page principale présentant les dif
 
 <br>
 
-## Que représentes sur celles-ci ?
+## Que représenter sur celles-ci ?
 On récupère des informations qui sont propres à la carte Raspberry PI telles que la charge, la mémoire, le delay, le temps de traitement d'une information. Par exemple, la charge à la granularité de la minute de l'heure et/ou d'une ou de plusieurs machine virtuelle. Il serait éventuellement possible de faire des statistiques dessus.
 
 <br>
