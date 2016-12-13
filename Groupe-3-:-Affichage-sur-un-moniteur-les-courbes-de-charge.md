@@ -66,7 +66,9 @@ C'est dans Taurus qu'on réalise les interfaces utilisateurs, puis dans Sardana 
 * Écrire de nouvelles intégrations:
  * Accès aux API
  * Capturer les évènements et les paramètres des applications
+
 <br><br>
+
 # Projet
 ## Outils utilisés
 Dans un premier temps, nous avons procédé à l’installation des différents logiciels nécessaires pour la réalisation de notre partie. Nous avons eu besoin de Docker, Sardana et Tango.
