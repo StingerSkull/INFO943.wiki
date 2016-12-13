@@ -31,6 +31,7 @@ Création de charge sur un site grâce a TSUNG (cette solution n'a pas été ret
 > TSUNG est un outil qui permet de faire des test de montée en charge sur une architecture, il peut géré touts type de protocoles tel que HTTP, WebDAV, SOAP, PostgreSQL, MYSQL et le LDAP.
 Il permet de simuler la monter en charge automatique ou par des scénarios que nous pouvons définir manuellement ou en enregistrant une activité qui pourra être ensuite reproduite.
 
+## Solutions retenues :
 Après avoir chercher plusieurs solutions nous avons choisi de créer des surcharges en lançant des scénarios programmé en Python,  
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
