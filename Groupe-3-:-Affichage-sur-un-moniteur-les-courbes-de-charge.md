@@ -56,8 +56,8 @@ C'est dans Taurus qu'on réalise les interfaces utilisateurs, puis dans Sardana 
  * Accès aux API
  * Capturer les évènements et les paramètres des applications
 
-## Projet
-# Outils utilisés
+# Projet
+## Outils utilisés
 Dans un premier temps, nous avons procédé à l’installation des différents logiciels nécessaires pour la réalisation de notre partie. Nous avons eu besoin de Docker, Sardana et Tango.
 
 Le logiciel Sardana est basé sur une architecture client-serveur. C’est un outil qui permet de faire des interfaces utilisateurs pour TANGO (Programmation Python).
@@ -76,6 +76,9 @@ Lorsqu’on envoie une url sur l’interface web créée, on récupère la répo
 
 Le système tango s’interface avec des drivers. On génère dans le driver lui-même la valeur de l’équipement.
 
-# Comparatif DataDOG vs Sardana-Tango
+## Comparatif DataDOG vs Sardana-Tango
+DataDog est un logiciel de supervision complet mais payant, il propose une vision des systèmes détaillé et une maintenance complète sans que nous ayons à intervenir.
+Le plus gros inconvénient est le prix de ce service qui est extrêmement coûteux comme donnée ci-dessous 
+
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
