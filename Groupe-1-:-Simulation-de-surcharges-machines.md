@@ -20,7 +20,7 @@ Notre projet :
 >Dans notre projet nous allons nous servir de Docker pour lancer plusieurs machines sur un seul ordinateur.
 Et lancer des scriptes qui permettrons de surcharger les machines. Ensuite un autre groupe s'occupera de la visualisation de la charge.
 
-{{grossir|Creation de sénario pour charger les PC}}
+{grossir|Creation de sénario pour charger les PC}
 
 Création de charge sur un site grâce a TSUNG [(lien source)](http://www.blog.florian-bogey.fr/tutoriel-tests-montee-charge-tsung-partie-2.html)
 
