@@ -6,11 +6,11 @@ Nous allons concevoir un environnement graphique et procéder à la définition 
 # Cahier des charges
 ## Contraintes
 Nous voulons que notre interface graphique rassemble différents points essentiels. Nous voulons donc qu’elle soit:
-	Intuitive
-	Flexible
-	Esthétique
-	En temps réel
-	Ergonomique
+* Intuitive
+* Flexible
+* Esthétique
+* En temps réel
+* Ergonomique
 
 Nous allons réaliser une interface similaire à celle de DataDOG
 
