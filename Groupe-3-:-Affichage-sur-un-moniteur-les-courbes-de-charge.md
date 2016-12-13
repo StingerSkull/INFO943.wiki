@@ -15,6 +15,7 @@ Nous voulons que notre interface graphique rassemble différents points essentie
 Nous allons réaliser une interface similaire à celle de DataDOG
 
 ![GitHub Logo](/images/Figure_1_Gr3.png)
+https://cloud.githubusercontent.com/assets/16222573/21144752/18dec1b0-c14c-11e6-99b6-7be70e9747f7.png
 Format: ![Site web DataDog](url)
 
 
