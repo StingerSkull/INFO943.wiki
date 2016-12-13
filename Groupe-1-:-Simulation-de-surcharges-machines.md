@@ -32,6 +32,12 @@ Nous avons chercher plusieurs solutions pour créer différents types de charge 
  TSUNG est un outil qui permet de faire des test de montée en charge sur une architecture, il peut géré touts type de protocoles tel que HTTP, WebDAV, SOAP, PostgreSQL, MYSQL et le LDAP.
 Il permet de simuler la monter en charge automatique ou par des scénarios que nous pouvons définir manuellement ou en enregistrant une activité qui pourra être ensuite reproduite.
 
+###Création de charge à partir d'un lien http (cette solution n'a pas été retenu pour notre projet)
+
+Nous pouvons créé une charge sur un site internet http. Pour cela nous utilisons la commande "ab n100 c30 <site http>".
+n100 définie 100 requêtes envoyées et c30 définie 30 machines en parallèle. Donc dans notre exemple il y aura 100 requêtes envoyé à partir de 30 machines sur le site internet http:/.
+Cependant, nous avons jugé trop compliqué la création d'un site internet par des scriptes, puis la surcharge de celle-ci. Nous avons donc pas retenu cette solution.
+
 ### Solutions retenues :
 Après avoir chercher plusieurs solutions nous avons choisi de créer des surcharges en lançant des scénarios programmé en Python, C etc... 
 
@@ -40,6 +46,12 @@ Après avoir chercher plusieurs solutions nous avons choisi de créer des surcha
 Dans le programme Python nous utilisons les multi-thread. Nous avons créé une fonction capable d’utiliser de manière aléatoire les CPU, pour cela, nous utilisons des tirages aléatoire et des temporisations.
 
 Dans un premier temps, nous faisons un premier tirage aléatoire d’une variable flottante que l’on met dans une variable. Ensuite, nous rentrons dans une boucle While qui a pour condition de sortie qu’un autre tirage aléatoire soit égale au premier. Quand cette condition est atteinte, un dernier tirage aléatoire est effectué afin de mettre en pause la fonction un certain temps puis celle-ci recommence.
+
+###Scénario Ubuntu : 
+
+Une fois notre container Ubuntu créé,  nous allons créer un fichier C permettant de lire dans un fichier CSV des données.
+
+Puis, nous allons créer un fichier C permettant de réaliser un algorithme de tri par propagation. Celui-ci consiste à comparer répétitivement les éléments consécutifs d'un tableau, et à les permuter lorsqu'ils sont mal triés. A la fin de l’algorithme, notre fonction nous retournera le tableau des valeurs classées dans l’ordre croissant.
 
 
  
