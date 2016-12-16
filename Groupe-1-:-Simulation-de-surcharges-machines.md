@@ -34,7 +34,7 @@ Il permet de simuler la monter en charge automatique ou par des scénarios que n
 
 ###Création de charge à partir d'un lien http (cette solution n'a pas été retenu pour notre projet)
 
-Nous pouvons créé une charge sur un site internet http. Pour cela nous utilisons la commande "ab n100 c30 <site http>".
+Nous pouvons créé une charge sur un site internet http. <br>Pour cela nous utilisons la commande "ab n100 c30 <site http>".
 n100 définie 100 requêtes envoyées et c30 définie 30 machines en parallèle. Donc dans notre exemple il y aura 100 requêtes envoyé à partir de 30 machines sur le site internet http:/.
 Cependant, nous avons jugé trop compliqué la création d'un site internet par des scriptes, puis la surcharge de celle-ci. Nous avons donc pas retenu cette solution.
 
@@ -51,6 +51,11 @@ Dans un premier temps, nous faisons un premier tirage aléatoire d’une variabl
 
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481894971-15497525-10211238249450047-1771060274-n.png)
+
+Nous obtenons les résultats suivants :
+<p align="center">
+![](http://image.noelshack.com/fichiers/2016/50/1481895700-chargeducpu.jpeg)
+
 
 ###Scénario Ubuntu : 
 
