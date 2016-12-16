@@ -41,6 +41,17 @@ Cependant, nous avons jugé trop compliqué la création d'un site internet par 
 ### Solutions retenues :
 Après avoir chercher plusieurs solutions nous avons choisi de créer des surcharges en lançant des scénarios programmé en Python, C etc... 
 
+###Scénario Ruby : 
+[liens utiles](https://www.ruby-lang.org/fr/about/)
+[liens utiles](http://www.gecif.net/articles/linux/ruby.html#install)
+
+
+
+    Le programme ruby va calculer la table de multiplication de 8, le chiffre 8 est multiplié à chaque fois par une variable “N “ qui s’incrémente.On cherche à simuler une boucle infinie pour rendre le calcul le plus consommateur possible en CPU.
+
+<p align="center">
+![](http://image.noelshack.com/fichiers/2016/50/1481902798-resultat.png)
+
 ###Scénario Python : 
 
 Dans le programme Python nous utilisons les multi-thread. Nous avons créé une fonction capable d’utiliser de manière aléatoire les CPU, pour cela, nous utilisons des tirages aléatoire et des temporisations.
