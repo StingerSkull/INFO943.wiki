@@ -64,11 +64,14 @@ Au départ le programme génère un nombre  aléatoire de visites sur le site. E
 Pour générer une charge sur le système nous avons décidé de faire tourner le programme en boucle infinie. 
 [liens du code](https://github.com/RSPierreLB/INFO943/compare/master...MichaelDefour-patch-2?expand=1#diff-26baf262664d03ea3922db345883510e)
 
+Explication du programme :
+<p align="center">
+![](http://image.noelshack.com/fichiers/2016/50/1481897797-graphejava.png)
+Résultat obtenu :
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481893080-imagejava.png)
 
-<p align="center">
-![](http://image.noelshack.com/fichiers/2016/50/1481897797-graphejava.png)
+
 
  
 
