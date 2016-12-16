@@ -52,7 +52,7 @@ Dans un premier temps, nous faisons un premier tirage aléatoire d’une variabl
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481894971-15497525-10211238249450047-1771060274-n.png)
 
-Nous obtenons les résultats suivants :
+<br>Nous obtenons les résultats de charge suivants :
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481895700-chargeducpu.jpeg)
 
