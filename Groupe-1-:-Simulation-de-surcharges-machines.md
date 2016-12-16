@@ -47,6 +47,9 @@ Dans le programme Python nous utilisons les multi-thread. Nous avons créé une 
 
 Dans un premier temps, nous faisons un premier tirage aléatoire d’une variable flottante que l’on met dans une variable. Ensuite, nous rentrons dans une boucle While qui a pour condition de sortie qu’un autre tirage aléatoire soit égale au premier. Quand cette condition est atteinte, un dernier tirage aléatoire est effectué afin de mettre en pause la fonction un certain temps puis celle-ci recommence.
 
+[liens du code](https://github.com/RSPierreLB/INFO943/compare/master...MichaelDefour-patch-1?expand=1#diff-7a95b769d226a5e09188004b06916cbc)
+[liens du code](https://github.com/RSPierreLB/INFO943/compare/master...MichaelDefour-patch-1?expand=1#diff-d929734513d2913f2920a5ba0df4ab0d)
+
 ###Scénario Ubuntu : 
 
 Une fois notre container Ubuntu créé,  nous allons créer un fichier C permettant de lire dans un fichier CSV des données.
