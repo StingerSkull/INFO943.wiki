@@ -57,14 +57,6 @@ Dans un premier temps, nous faisons un premier tirage aléatoire d’une variabl
 ![](http://image.noelshack.com/fichiers/2016/50/1481895700-chargeducpu.jpeg)
 
 
-###Scénario Ubuntu : 
-
-Une fois notre container Ubuntu créé,  nous allons créer un fichier C permettant de lire dans un fichier CSV des données.
-
-Puis, nous allons créer un fichier C permettant de réaliser un algorithme de tri par propagation. Celui-ci consiste à comparer répétitivement les éléments consécutifs d'un tableau, et à les permuter lorsqu'ils sont mal triés. A la fin de l’algorithme, notre fonction nous retournera le tableau des valeurs classées dans l’ordre croissant.
-<p align="center">
-![](http://image.noelshack.com/fichiers/2016/50/1481892453-image2.png)
-
 ###Scénario JAVA :
 
 Le programme simule ici des personnes qui achètent des articles sur un site internet. Il faut préciser que le site est imaginaire - pas de site internet et pas de véritable connexion à internet -. Seuls les personnes et les articles sont réels. <br><br>
@@ -75,6 +67,15 @@ Pour générer une charge sur le système nous avons décidé de faire tourner l
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481893080-imagejava.png)
  
+
+###Scénario Ubuntu : 
+
+Une fois notre container Ubuntu créé,  nous allons créer un fichier C permettant de lire dans un fichier CSV des données.
+
+Puis, nous allons créer un fichier C permettant de réaliser un algorithme de tri par propagation. Celui-ci consiste à comparer répétitivement les éléments consécutifs d'un tableau, et à les permuter lorsqu'ils sont mal triés. A la fin de l’algorithme, notre fonction nous retournera le tableau des valeurs classées dans l’ordre croissant.
+<p align="center">
+![](http://image.noelshack.com/fichiers/2016/50/1481892453-image2.png)
+
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
 
