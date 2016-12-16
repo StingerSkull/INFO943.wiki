@@ -76,6 +76,14 @@ Puis, nous allons créer un fichier C permettant de réaliser un algorithme de t
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481892453-image2.png)
 
+Pseudo-code de la fonction “tri_bulles”:
+<p align="center">
+![](http://image.noelshack.com/fichiers/2016/50/1481896839-progjojo.png)
+
+Ensuite, nous allons créer une autre fonction C permettant de calculer la valeur moyenne avec des coefficients et nous allons créer une fonction permettant de stocker ce résultat dans un fichier CSV.
+<p align="center">
+![](http://image.noelshack.com/fichiers/2016/50/1481896938-imagejojo.png)
+
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
 
