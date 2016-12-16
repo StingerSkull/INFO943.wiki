@@ -63,6 +63,8 @@ Puis, nous allons créer un fichier C permettant de réaliser un algorithme de t
 Le programme simule ici des personnes qui achètent des articles sur un site internet. Il faut préciser que le site est imaginaire - pas de site internet et pas de véritable connexion à internet -. Seuls les personnes et les articles sont réels. <br><br>
 Au départ le programme génère un nombre  aléatoire de visites sur le site. Ensuite il crée des personnes avec une identité tirée au sort parmi un ensemble d’identités possibles. Chaque personne achète un nombre d’articles compris entre 0 et 6. Chaque article a des propriétés différente. Les articles peuvent être une moto, une voiture, un vélo, un skateboard, des chaussures, un jeu vidéo. Les propriétés d’une voiture par exemple sont sa couleur, son modèle et son année de production tandis que celles d’un vélo sont uniquement sa couleur. Le programme tourne autant  de fois que le nombre de jours défini en paramètre du programme.<br><br>
 Pour générer une charge sur le système nous avons décidé de faire tourner le programme en boucle infinie. 
+[liens du code](https://github.com/RSPierreLB/INFO943/compare/master...MichaelDefour-patch-2?expand=1#diff-26baf262664d03ea3922db345883510e)
+
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481893080-imagejava.png)
  
