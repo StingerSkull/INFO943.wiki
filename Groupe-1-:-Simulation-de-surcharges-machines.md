@@ -49,6 +49,8 @@ Dans un premier temps, nous faisons un premier tirage aléatoire d’une variabl
 
 [liens du code](https://github.com/RSPierreLB/INFO943/compare/master...MichaelDefour-patch-1?expand=1#diff-7a95b769d226a5e09188004b06916cbc)
 
+<p align="center">
+![](http://image.noelshack.com/fichiers/2016/50/1481894971-15497525-10211238249450047-1771060274-n.png)
 
 ###Scénario Ubuntu : 
 
