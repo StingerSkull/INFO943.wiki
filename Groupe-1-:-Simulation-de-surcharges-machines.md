@@ -45,9 +45,7 @@ Après avoir chercher plusieurs solutions nous avons choisi de créer des surcha
 [liens utiles](https://www.ruby-lang.org/fr/about/)
 [liens utiles](http://www.gecif.net/articles/linux/ruby.html#install)
 
-
-
-    Le programme ruby va calculer la table de multiplication de 8, le chiffre 8 est multiplié à chaque fois par une variable “N “ qui s’incrémente.On cherche à simuler une boucle infinie pour rendre le calcul le plus consommateur possible en CPU.
+Le programme ruby va calculer la table de multiplication de 8, le chiffre 8 est multiplié à chaque fois par une variable “N “ qui s’incrémente.On cherche à simuler une boucle infinie pour rendre le calcul le plus consommateur possible en CPU.
 
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481902798-resultat.png)
