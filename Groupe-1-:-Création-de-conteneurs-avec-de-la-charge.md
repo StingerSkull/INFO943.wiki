@@ -8,7 +8,7 @@ Et lancer des scriptes qui permettrons de créer de la charge sur les machines. 
 Docker permet de créer des environnements (appelées conainers) de manière à isoler des
 applications. Docker n'est pas considéré comme une VM malgré que en terme d'utilisation, il 
 peut être apparenté à une VM. Il permet de lancer un environnement, et isoler les composants 
-de ce container avec les composants de mon hôte. Mais il est bien plus perfomant que les VMs.
+de ce conteneur avec les composants de mon hôte. Mais il est bien plus perfomant que les VMs.
 Car dans une machine virtuelle, nous allouons physiquement de la RAM et du stockage alors que 
 avec Docker, tout est partagé avec le Linux Hote qui utilise Docker voir image ci-dessous.
       
@@ -87,7 +87,7 @@ Résultat obtenu :
 
 ###Scénario Ubuntu : 
 
-Une fois notre container Ubuntu créé,  nous allons créer un fichier C permettant de lire dans un fichier CSV des données.
+Une fois notre conteneur Ubuntu créé,  nous allons créer un fichier C permettant de lire dans un fichier CSV des données.
 
 Puis, nous allons créer un fichier C permettant de réaliser un algorithme de tri par propagation. Celui-ci consiste à comparer répétitivement les éléments consécutifs d'un tableau, et à les permuter lorsqu'ils sont mal triés. A la fin de l’algorithme, notre fonction nous retournera le tableau des valeurs classées dans l’ordre croissant.
 <p align="center">
