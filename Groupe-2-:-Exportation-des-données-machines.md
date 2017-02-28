@@ -13,7 +13,9 @@ Le Raspberry pi est un nano ordinateur de la taille d'une carte de crédit que l
 ## API Docker
 ![](http://blog.inovia-conseil.fr/wp-content/uploads/2015/05/docker-remote.png)
 
-L'API Docker nous permet de récupérer les données provenant des machines virtuelles.
+
+Docker permet de créer des environnements (appelées containers) de manière à isoler des applications. Docker repose sur le kernel Linux et sur une fonctionnalité : les containers. L'idée est de lancer du code (ou d'exécuter une tâche) dans un environnement isolé. 
+Dans ce projet, l'API Docker nous permet de récupérer les données provenant des machines virtuelles.
 
 ##Tango
 ![](https://image.slidesharecdn.com/tangoworkshop2013-introduction-140826160437-phpapp01/95/20130313-tango-workshop-5-638.jpg?cb=1409069200)
