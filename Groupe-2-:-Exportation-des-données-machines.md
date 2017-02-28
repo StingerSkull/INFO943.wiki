@@ -32,6 +32,8 @@ Nous avons installé Tango sur la Raspberry pour pouvoir l'utiliser et utiliser 
 Pogo  permet d’exporter un code auto-généré de la classe créée (Python, C++, Java). Cette classe intègre toutes les fonctionnalités liées à TANGO comme l’intégration dans la base de données.
 Pogo nous a permis de générer les codes en python pour notre utilisation. A savoir recevoir les données et les mettre dans la base de données.
 
+![](https://scontent-cdg2-1.xx.fbcdn.net/v/t34.0-12/17021694_10154468112038284_261927367939712493_n.jpg?oh=de8ac5e22a9321b2d1f86525be80841e&oe=58B7832C)
+
 ##Jive
 ![](http://www.esrf.eu/computing/cs/tango/tango_doc/tools_doc/jive_doc/_images/jive.jpg)
 
