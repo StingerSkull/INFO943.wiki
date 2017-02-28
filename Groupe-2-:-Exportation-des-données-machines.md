@@ -20,7 +20,7 @@ Dans ce projet, l'API Docker nous permet de récupérer les données provenant d
 ##Tango
 ![](https://image.slidesharecdn.com/tangoworkshop2013-introduction-140826160437-phpapp01/95/20130313-tango-workshop-5-638.jpg?cb=1409069200)
 
-Tango Controls est un projet open-source commencé en 199 par l’ERSF (grenoble)
+Tango Controls est un projet open-source commencé en 1999 par l’ERSF (grenoble)
 C’est une solution middleware, c’est une couche permettant la communication entre la couche matériel et la couche logiciel.
 Le logiciel Tango permet ainsi de regrouper des périphériques au sein d’une base de données composée par une liste d’attributs et de commandes. 
 Chacun des types composants disposera de caractéristiques et drivers qui lui sont propres mais structurées par les standards Tango.
