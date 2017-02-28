@@ -43,4 +43,8 @@ Nous avons implémenté un serveur sur une Raspberry Pi. Notre choix c'est port�
 
 ![](https://upload.wikimedia.org/wikipedia/fr/thumb/6/62/MySQL.svg/1280px-MySQL.svg.png)
 
+##Conclusion
+
+Ce projet nous a permis de travailler en parralèle avec 2 autres équipes, de prendre en main différents logiciels tels que Tango. Nous avons pu découvrir l'utilisation d'un système SCADA pour un projet conséquent.
+
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
