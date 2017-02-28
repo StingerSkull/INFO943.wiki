@@ -1,7 +1,7 @@
 # Introduction
 
 Dans cette partie nous allons nous servir de Docker pour lancer plusieurs machines sur un seul ordinateur.
-Et lancer des scriptes qui permettrons de surcharger les machines. Ensuite les autre groupes s'occupera de la récupération et de la visualisation de la charge.
+Et lancer des scriptes qui permettrons de créer de la charge sur les machines. Ensuite les autre groupes s'occupera de la récupération et de la visualisation de la charge.
 
 
 ##Docker : [Lien source](https://www.wanadev.fr/23-tuto-docker-comprendre-docker-partie1/) 
