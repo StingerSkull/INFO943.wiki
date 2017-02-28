@@ -22,7 +22,7 @@ Création des DockerFiles :
 Les Dockerfile, document de 'chef d'orcherstre' permet à 2 utilisateurs avec des OS 
 différents de monter une image similaire.
 
-# Création de scénario de surcharge pour les PCs
+# Création de scénario de charge pour les PCs
 
 Nous avons chercher plusieurs solutions pour créer différents types de charge ce qui permet d'être cohérent avec la réalités. 
 
