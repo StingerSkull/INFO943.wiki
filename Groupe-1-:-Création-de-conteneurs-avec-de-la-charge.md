@@ -173,6 +173,11 @@ Ensuite, nous allons créer une autre fonction C permettant de calculer la valeu
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481896938-imagejojo.png)
 
+###Création de conteneurs pour les scénarios : 
+
+Pour utiliser les programmes développés précédemment, nous avons créer un script permettant de générer des conteneurs pour chaque programme. Pour cela, nous avons créé un dossier général contenant chacun un dossier par programme. Ceux-ci contiennent chacun un DockerFile. Ces Docker Files permettent de décrire la création de chacun des conteneurs (utilisation de l'image Python, Ubuntu...).
+
+Enfin, le script "bash" créer et démarre chaque conteneur. Ensuite, il copie chaque programme (développés dans le paragraphe précédent) et les démarre sur chaque conteneur correspondant 
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
 
