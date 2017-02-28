@@ -15,7 +15,7 @@ Le Raspberry Pi est un nano ordinateur de la taille d'une carte de crédit que l
 
 
 Docker permet de créer des environnements (appelés containers) de manière à isoler des applications. Docker repose sur le kernel Linux et sur une fonctionnalité : les containers. L'idée est de lancer du code (ou d'exécuter une tâche) dans un environnement isolé. 
-Dans ce projet, l'API Docker nous permet de récupérer les données provenant des machines virtuelles.
+Dans ce projet, l'API Docker nous permet de récupérer les données provenant des machines virtuelles. Nous utilisons des requêtes HTTP qui nous retourne les données dans le format JSON. 
 
 ##Tango
 ![](https://image.slidesharecdn.com/tangoworkshop2013-introduction-140826160437-phpapp01/95/20130313-tango-workshop-5-638.jpg?cb=1409069200)
@@ -24,18 +24,20 @@ Tango Controls est un projet open-source commencé en 1999 par l’ERSF (Grenobl
 C’est une solution middleware, c’est-à-dire une couche permettant la communication entre la couche matérielle et la couche logicielle.
 Le logiciel Tango permet ainsi de regrouper des périphériques au sein d’une base de données composée par une liste d’attributs et de commandes. 
 Chacun des types composants disposera de caractéristiques et drivers qui lui sont propres mais structurés par les standards Tango.
+Nous avons installé Tango sur la Raspberry pour pouvoir l'utiliser et utiliser ses différentes composantes.
 
 ##Pogo
 ![](https://schneide.files.wordpress.com/2014/12/pogo-timedevice.png)
 
 Pogo  permet d’exporter un code auto-généré de la classe créée (Python, C++, Java). Cette classe intègre toutes les fonctionnalités liées à TANGO comme l’intégration dans la base de données.
+Pogo nous a permis de générer les codes en python pour notre utilisation. A savoir recevoir les données et les mettre dans la base de données.
 
 ##Jive
 ![](http://www.esrf.eu/computing/cs/tango/tango_doc/tools_doc/jive_doc/_images/jive.jpg)
 
 Jive est l’outil d’administration de base de données Tango. Il est développé entièrement en Java par l’ERSF. Il permet de créer des serveurs Tango et d’ajouter des «devices» selon une classe définie.
 On peut ensuite configurer le composant mais aussi le tester et le contrôler directement au sein de l’interface de Jive.
-
+Nous avons utilisé Jive pour manipuler les différents devices que nous avons créé pour le projet.
 
 ## Base de données
 
