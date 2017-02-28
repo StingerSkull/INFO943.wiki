@@ -39,7 +39,7 @@ n100 définie 100 requêtes envoyées et c30 définie 30 machines en parallèle.
 Cependant, nous avons jugé que ça nous prendrais trop de temps de créer un site internet par des scriptes, puis créer de la charge sur celle-ci. Nous avons donc pas retenu cette solution.
 
 ### Solutions retenues :
-Après avoir chercher plusieurs solutions nous avons choisi de créer de la charge en lançant des scénarios programmé en Python, C etc... 
+Après avoir chercher plusieurs solutions nous avons choisi de créer de la charge en lançant des scénarios programmé en C++, C etc... 
 
 ###Scénario Ruby : 
 [liens utiles](https://www.ruby-lang.org/fr/about/)
@@ -50,9 +50,9 @@ Le programme ruby va calculer la table de multiplication de 8, le chiffre 8 est 
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481902798-resultat.png)
 
-###Scénario Python : 
+###Scénario C++ : 
 
-Dans le programme Python nous utilisons les multi-thread. Nous avons créé une fonction capable d’utiliser de manière aléatoire les CPU, pour cela, nous utilisons des tirages aléatoire et des temporisations.
+Dans le programme C++ nous utilisons les multi-thread. Nous avons créé une fonction capable d’utiliser de manière aléatoire les CPU, pour cela, nous utilisons des tirages aléatoire et des temporisations.
 
 Dans un premier temps, nous faisons un premier tirage aléatoire d’une variable flottante que l’on met dans une variable. Ensuite, nous rentrons dans une boucle While qui a pour condition de sortie qu’un autre tirage aléatoire soit égale au premier. Quand cette condition est atteinte, un dernier tirage aléatoire est effectué afin de mettre en pause la fonction un certain temps puis celle-ci recommence.
 
