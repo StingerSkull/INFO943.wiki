@@ -5,7 +5,7 @@ Nous avons réalisé un projet dans le cadre de notre cours INFO943 "Supervision
 Ce projet consiste à réaliser la supervision de plusieurs machines réparties dans le monde. 
 Ce projet a été réalisé par le groupe FI5 IAI de la promo 2016/2017."
 
-   Pour réaliser ce projet, il nous a fallu tout d'abord simuler des containers et ajouter 
+   Pour réaliser ce projet, il nous a fallu tout d'abord simuler des conteneurs et ajouter 
 des charges pour chacune d'elles. Ensuite il faut récupérer ces informations et les stocker 
 dans une base de données. Finalement il faut afficher les résultats sous forme de courbes ou 
 de tableaux pour être facilement compréhensible.
