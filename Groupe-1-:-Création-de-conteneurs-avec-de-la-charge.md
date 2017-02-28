@@ -73,7 +73,27 @@ Host: 192.168.0.50:1234
 User-Agent: Docker-Client/1.6.0
 Accept-Encoding: gzip
 
+On pourrait donc se passer du client Docker et utiliser directement l’utilitaire cURL, dont la 
+commande équivalente à docker ps serait :
 
+jordi@laptop:~$ curl -X GET http://192.168.0.50:1234/v1.18/containers/json
+
+Enfin, on peut directement accéder aux données fournis par l’API Docker en
+renseignant l’adresse suivante dans le navigateur web du client :
+
+http://192.168.0.50:1234/v1.18/containers/json
+
+<p align="center">
+![](https://image.noelshack.com/fichiers/2017/09/1488280338-docker2.png)
+
+Pour accéder aux données d’un conteneur spécifique, il suffit d’utiliser les
+fonctions précédentes avec l’URL :
+
+http://192.168.0.50:1234/v1.18/containers/(id or name)/json
+
+A présent, il est possible d’accéder à distance à toutes les données de
+performances des conteneurs d’une machine hôte (CPU, RAM…) mais aussi de créer,
+supprimer et modifier les conteneurs.
 
 # Création de scénario de charge pour les PCs
 
