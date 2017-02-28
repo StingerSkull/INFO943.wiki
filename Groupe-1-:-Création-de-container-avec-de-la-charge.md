@@ -36,10 +36,10 @@ Il permet de simuler la monter en charge automatique ou par des scénarios que n
 
 Nous pouvons créé une charge sur un site internet http. <br>Pour cela nous utilisons la commande "ab n100 c30 <site http>".
 n100 définie 100 requêtes envoyées et c30 définie 30 machines en parallèle. Donc dans notre exemple il y aura 100 requêtes envoyé à partir de 30 machines sur le site internet http:/.
-Cependant, nous avons jugé trop compliqué la création d'un site internet par des scriptes, puis la surcharge de celle-ci. Nous avons donc pas retenu cette solution.
+Cependant, nous avons jugé que ça nous prendrais trop de temps de créer un site internet par des scriptes, puis créer de la charge sur celle-ci. Nous avons donc pas retenu cette solution.
 
 ### Solutions retenues :
-Après avoir chercher plusieurs solutions nous avons choisi de créer des surcharges en lançant des scénarios programmé en Python, C etc... 
+Après avoir chercher plusieurs solutions nous avons choisi de créer de la charge en lançant des scénarios programmé en Python, C etc... 
 
 ###Scénario Ruby : 
 [liens utiles](https://www.ruby-lang.org/fr/about/)
