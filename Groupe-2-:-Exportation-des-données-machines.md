@@ -37,6 +37,8 @@ On peut ensuite configurer le composant mais aussi le tester et le contrôler di
 
 ## Base de données
 
-Nous avons implémenté un serveur sur une Raspberry Pi. Notre choix c'est porté sur le SGBD MySQL et sa structure sera gérée par tango.
+Nous avons implémenté un serveur sur une Raspberry Pi. Notre choix c'est porté sur le SGBD MySQL et sa structure sera gérée par tango. MySQL est un SGBD libre, puissant, massivement utilisé (environ 56 % de parts de marché des SGBD libres).
+
+![](https://upload.wikimedia.org/wikipedia/fr/thumb/6/62/MySQL.svg/1280px-MySQL.svg.png)
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
