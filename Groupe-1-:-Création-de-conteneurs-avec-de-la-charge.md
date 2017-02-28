@@ -22,6 +22,59 @@ Création des DockerFiles :
 Les Dockerfile, document de 'chef d'orcherstre' permet à 2 utilisateurs avec des OS 
 différents de monter une image similaire.
 
+### Travail réalisé :
+
+Docker Remote API : communiquer les données des conteneurs
+<p align="center">
+![](https://image.noelshack.com/fichiers/2017/09/1488279834-docker1.png)
+
+Afin de transmettre les données de performance des conteneurs, nous avons utilisé l’API de Docker.  
+Travaillant sous l’OS Ubuntu, nous avons éditer le fichier /etc/default/docker
+puis renseigner la variable d’environnement DOCKER_OPTS comme suit : 
+DOCKER_OPTS="-H tcp://0.0.0.0:1234 -H unix:///var/run/docker.sock".
+
+Ainsi, le client Docker installé localement interagit avec le démon via le socket 
+UNIX /var/run/docker.sock. Le protocole d’échange utilisé par l’API Docker est de type REST 
+et  le corps de la réponse est au format JSON.
+
+Enfin, il suffit de redémarrer le service Docker pour que le système prenne en compte notre
+modification avec la commande :
+
+sudo service docker restart
+
+A présent, le démon écoute sur le port TCP 1234 ainsi que sur le socket UNIX
+ /var/run/docker.sock.
+
+Maintenant, des clients du réseau (une autre machine),sont en capacité d’interroger l’hôte Docker,
+ utiliser la commande docker en renseignant l’option -H avec l’adresse et le port d’écoute de 
+l’hôte Docker distant. On supposera par la suite que la machine hôte des conteneurs possède 
+l’adresse IP  192.168.0.29.
+
+L’exemple ci-dessous permet d’afficher la liste des conteneurs actifs sur l’hôte Docker distant :
+ 
+jordi@laptop:~$ docker -H=192.168.0.29:1234 ps
+CONTAINER ID        IMAGE               COMMAND                CREATED             
+STATUS              PORTS               NAMES
+6faede9c46af        nginx:latest        “nginx -g ‘daemon of   12 minutes ago      
+Up 12 minutes       80/tcp, 443/tcp     sleepy_lalande
+
+Note : On peut aussi renseigner la variable d’environnement DOCKER_HOST sur le poste client 
+(export DOCKER_HOST=192.168.0.50:1234) et lancer tout simplement la commande 
+docker ps sans l’option -H 
+
+A l’aide de tcpdump, interceptons les échanges entre le client Docker et l’hôte Docker distant :
+
+jordi@laptop:~$ sudo tcpdump -c 20 -s 0 -i en1 -A host 192.168.0.50 and tcp port 1234
+
+On remarquera que la requête issue de la commande docker ps est la suivante :
+
+GET /v1.18/containers/json HTTP/1.1
+Host: 192.168.0.50:1234
+User-Agent: Docker-Client/1.6.0
+Accept-Encoding: gzip
+
+
+
 # Création de scénario de charge pour les PCs
 
 Nous avons chercher plusieurs solutions pour créer différents types de charge ce qui permet d'être cohérent avec la réalités. 
@@ -64,7 +117,6 @@ Dans un premier temps, nous faisons un premier tirage aléatoire d’une variabl
 <br>Nous obtenons les résultats de charge suivants :
 <p align="center">
 ![](http://image.noelshack.com/fichiers/2016/50/1481895700-chargeducpu.jpeg)
-
 
 ###Scénario JAVA :
 
