@@ -25,6 +25,7 @@ Chacun des types composants disposera de caractéristiques et drivers qui lui so
 
 ##Pogo
 ![](https://schneide.files.wordpress.com/2014/12/pogo-timedevice.png)
+
 Pogo  permet d’exporter un code auto généré de la classe crée (Python, C++, Java). Cette classe intègre toute les fonctionnalité liées à TANGO comme l’intégration dans la base de donnée.
 
 ##Jive
