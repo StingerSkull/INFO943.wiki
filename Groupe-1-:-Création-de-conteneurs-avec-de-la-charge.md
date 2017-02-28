@@ -179,6 +179,9 @@ Pour utiliser les programmes développés précédemment, nous avons créer un s
 
 Enfin, le script "bash" créer et démarre chaque conteneur. Ensuite, il copie chaque programme (développés dans le paragraphe précédent) et les démarre sur chaque conteneur correspondant a type de programme. Ainsi, ces programmes permettent de générer de la charge sur chaque conteneur et ainsi faire varier les informations de performances (CPU, RAM...).
 
+
+
+
 Par la suite, le développement d'une machine cliente permettra de lire les données de performance des conteneurs via les données JSON fournis par l'API. Enfin, il sera possible de stocker et visualiser ces données afin de réaliser une application de supervison.
 
  [Retour](https://github.com/RSPierreLB/INFO943/wiki/Projet-INFO-943-Supervision)
